@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login | Smart Classroom Reporter</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: "Inter", sans-serif;
+    }
+
+    body {
+      margin: 0;
+      height: 100vh;
+      background: #f5f7fb;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .login-container {
+      background: #ffffff;
+      width: 360px;
+      padding: 32px;
+      border-radius: 12px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    }
+
+    .login-container h2 {
+      margin: 0 0 8px;
+      font-size: 22px;
+      font-weight: 600;
+      color: #1f2937;
+      text-align: center;
+    }
+
+    .login-container p {
+      margin-bottom: 24px;
+      font-size: 14px;
+      color: #6b7280;
+      text-align: center;
+    }
+
+    .login-container input {
+      width: 100%;
+      padding: 12px 14px;
+      margin-bottom: 14px;
+      border-radius: 8px;
+      border: 1px solid #d1d5db;
+      font-size: 14px;
+      outline: none;
+    }
+
+    .login-container input:focus {
+      border-color: #2563eb;
+    }
+
+    .login-container button {
+      width: 100%;
+      padding: 12px;
+      background: #2563eb;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 15px;
+      font-weight: 500;
+      cursor: pointer;
+    }
+
+    .login-container button:hover {
+      background: #1e40af;
+    }
+
+    #msg {
+      margin-top: 12px;
+      font-size: 13px;
+      color: #dc2626;
+      text-align: center;
+    }
+
+    .footer {
+      margin-top: 20px;
+      font-size: 12px;
+      color: #9ca3af;
+      text-align: center;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="login-container">
+    <h2>Smart Classroom Reporter</h2>
+    <p>Sign in to report classroom issues</p>
+
+    <input type="email" id="email" placeholder="Email address" required>
+    <input type="password" id="password" placeholder="Password" required>
+
+    <button onclick="login()">Login</button>
+
+    <div id="msg"></div>
+
+    <div class="footer">
+      Powered by Firebase Authentication
+    </div>
+  </div>
+
+  <!-- Firebase Auth Logic -->
+  <script type="module" src="js/auth.js"></script>
+
+</body>
+</html>
